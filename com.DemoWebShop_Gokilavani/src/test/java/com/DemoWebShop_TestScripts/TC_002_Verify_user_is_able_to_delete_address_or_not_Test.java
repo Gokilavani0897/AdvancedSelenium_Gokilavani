@@ -30,7 +30,7 @@ public class TC_002_Verify_user_is_able_to_delete_address_or_not_Test  extends B
 		
 		Thread.sleep(2000);
 		WebDriverUtility.webpagescreenshot(driver);
-		
+		System.out.println("Delete Address");
 		
 		
 	}

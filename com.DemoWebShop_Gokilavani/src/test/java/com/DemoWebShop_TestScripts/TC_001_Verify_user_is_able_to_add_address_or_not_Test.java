@@ -36,8 +36,7 @@ public class TC_001_Verify_user_is_able_to_add_address_or_not_Test extends Base_
 		addnew.getPhonenumbertxtfld().sendKeys(f1.readdatafromexcelfile("Sheet1", 2, 8));
 		addnew.getSavebtn().click();
 		
-//		Thread.sleep(2000);
-//		driver.switchTo().alert().accept();
+        System.out.println("Add Address");
 		
 
 		Thread.sleep(2000);
