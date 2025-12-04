@@ -52,13 +52,13 @@ public class Base_Test {
 	public void beforeclass() throws IOException {
 		System.out.println("@Launch Browser");
 
-		String browser = Fileutility.readdatafrompropertyfile("browsername");
-		String url = Fileutility.readdatafrompropertyfile("url");
+//		String browser = Fileutility.readdatafrompropertyfile("browsername");
+//		String url = Fileutility.readdatafrompropertyfile("url");
 		
 		
 //	run throw cmd    
-//		String browser = System.getProperty("browsername");
-//		String url = System.getProperty("url");
+		String browser = System.getProperty("browsername");
+		String url = System.getProperty("url");
 		
 
 		if (browser.equalsIgnoreCase("chrome")) {
